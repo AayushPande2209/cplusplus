@@ -1,6 +1,6 @@
 /**
- * @file Lab11_username.cpp
- * @author Your Name
+ * @file Lab11_apande.cpp
+ * @author Aayush Pande
  * @date 2026-11-29
  * @brief Looks up an Ohio city and handles an out-of-range vector index.
  */
